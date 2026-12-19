@@ -15,7 +15,7 @@ func BuildManifest(endpointURL string) Manifest {
 	}
 	return Manifest{
 		Key:           PluginKey,
-		DisplayName:   "企业微信群机器人通知",
+		DisplayName:   "企业微信",
 		Category:      "notification",
 		CategoryLabel: "消息通知",
 		Description:   "将待决策提醒、线上缺陷告警、发版上线喜报与人机接力事件实时推送至企业微信群，支持色彩 Markdown 与模板卡片双样式、定向 @ 成员/手机号提醒、手动播报与受控 AI MCP 工具。",
